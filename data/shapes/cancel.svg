@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+  <g id="Group_2" data-name="Group 2" transform="translate(-0.16)">
+    <g id="Ellipse_1" data-name="Ellipse 1" transform="translate(0.16)" fill="none" stroke="#fd6262" stroke-width="1">
+      <circle cx="15" cy="15" r="15" stroke="none"/>
+      <circle cx="15" cy="15" r="14.5" fill="none"/>
+    </g>
+    <line id="Line_3" data-name="Line 3" x2="13.21" y2="13.043" transform="translate(8.598 8.478)" fill="none" stroke="#fd6262" stroke-width="1.5"/>
+    <line id="Line_4" data-name="Line 4" y1="13.043" x2="11.889" transform="translate(8.598 8.478)" fill="none" stroke="#fd6262" stroke-width="1.5"/>
+  </g>
+</svg>
